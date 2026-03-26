@@ -1,0 +1,58 @@
+import { StyleSheet } from 'react-native';
+
+export default StyleSheet.create({
+    scanInstructionCamera: {
+  position: 'absolute',
+  top: 100,
+  alignSelf: 'center',
+  color: 'white',
+  fontSize: 16,
+  fontWeight: '600',
+  backgroundColor: 'rgba(0,0,0,0.4)',
+  paddingHorizontal: 12,
+  paddingVertical: 6,
+  borderRadius: 8,
+},
+  container: { flex: 1, backgroundColor: '#f5f5f5' },
+  scanContainer: { flex: 1, padding: 20, justifyContent: 'center', alignItems: 'center' },
+  scanFrame: {
+    width: 220,
+    height: 220,
+    borderWidth: 2,
+    borderColor: '#7C4DFF',
+    borderRadius: 12,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+  scanInstruction: { marginTop: 12, fontSize: 16, color: '#333', textAlign: 'center' },
+  primaryButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#7C4DFF',
+    paddingVertical: 14,
+    paddingHorizontal: 24,
+    borderRadius: 12,
+  },
+  primaryButtonText: { color: 'white', fontSize: 16, fontWeight: '600', marginLeft: 8 },
+  resultContainer: {
+    marginTop: 20,
+    padding: 12,
+    backgroundColor: '#E0E0FF',
+    borderRadius: 12,
+  },
+  resultText: { fontSize: 16, fontWeight: '600', color: '#333' },
+  cameraContainer: { flex: 1, backgroundColor: 'black' },
+  overlay: { position: 'absolute', top: 50, left: 0, right: 0, alignItems: 'center' },
+  overlayText: {
+    color: 'white',
+    fontSize: 16,
+    fontWeight: '600',
+    backgroundColor: 'rgba(0,0,0,0.4)',
+    padding: 8,
+    borderRadius: 6,
+  },
+  
+  closeButton: { position: 'absolute', top: 40, right: 20, backgroundColor: 'rgba(0,0,0,0.4)', padding: 8, borderRadius: 20 },
+  permissionText: { flex: 1, textAlign: 'center', textAlignVertical: 'center', fontSize: 16, color: '#333' },
+});
